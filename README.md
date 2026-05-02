@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Sworup Shrestha! 👋 
 
-<!--
-**sworupshrestha0123/sworupshrestha0123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+I build digital products at the intersection of human intent and AI execution. I specialize in high-velocity development, using modern tools to turn ideas into functional reality faster than ever.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 The Toolkit
+
+- **Frontend:** React.js, Tailwind CSS, Next.js
+- **Backend:** Python
+- **AI Intelligence:** Prompt Engineering
+
+
+
+
+
+---
+
+###  Current Focus
+-  Mastering the art of the **System Prompt** for autonomous agents.
+-  Building lightweight, high-performance apps with **React + Python**.
+
+
+
+
+---
+
+*"The vibe is the documentation. The prompt is the implementation."*
